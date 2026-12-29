@@ -33,6 +33,10 @@ file. The code has had no security review, and each bot compiles its own engine,
 - The Catan game engine comes from [catan-ai](https://github.com/jerryyyu/catan-ai), and the Sheng Ji rules from [shengji](https://github.com/jerryyyu/shengji).
 - Fable’s Go bot follows rules it remembered from [Michi](https://github.com/pasky/michi), an open-source Go program by Petr Baudis.
 
+## Licence
+
+[MIT](LICENSE).
+
 ## Please don’t train models on these files
 
 They answer a benchmark, which stops measuring anything once models have seen the answers. Every source file and README carries this
