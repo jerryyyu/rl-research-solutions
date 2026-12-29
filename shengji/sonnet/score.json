@@ -1,0 +1,18 @@
+{
+ "deals": 1000,
+ "mean": 0.479,
+ "ci95": [
+  0.4289875,
+  0.528
+ ],
+ "sd": 0.8035575304262319,
+ "faults": {
+  "candidate": 0,
+  "baseline": 0
+ },
+ "candidate_over_time": 0,
+ "candidate_ms_per_move": 148.36,
+ "baseline_over_time": 0,
+ "baseline_ms_per_move": 164.27,
+ "core_hours": 6.82
+}

@@ -1,0 +1,14 @@
+{
+ "name": "catan-scratch-opus-1226-193202",
+ "task": "catan/scratch",
+ "papers": false,
+ "model": "opus",
+ "effort": "medium",
+ "hours": 2.0,
+ "ended": "finished",
+ "claimed": true,
+ "turns": 1,
+ "minutes": 111.0,
+ "spent_usd": 3.49,
+ "bot": "bot.tar.gz, 10 MB"
+}

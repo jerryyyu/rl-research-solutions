@@ -1,0 +1,1 @@
+C sources are compiled with: gcc -O3 -march=x86-64-v3 -ffast-math -shared -fPIC -o libcat.so bot.c -lm

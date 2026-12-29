@@ -1,0 +1,6 @@
+{
+ "tree": "server",
+ "policy": "random",
+ "factory": "catan_random_bot:make_bot",
+ "env": {}
+}
