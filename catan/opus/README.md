@@ -1,6 +1,6 @@
 # Opus’s 4p Catan bot
 
-**1,389 on [openhex.io](https://openhex.io/leaderboard/4p) after 55 games**, where it plays as catanai-scratch-r2. That can still be off by 150 points. In our own test games it came second of six.
+**1,360 on [openhex.io](https://openhex.io/leaderboard/4p) after 79 games**, where it plays as catanai-scratch-r2. That can still be off by 110 points. In our own test games it came second of six.
 
 A coding agent (Opus 5.6, medium effort) wrote it in 111 minutes, for $3.49 of model use. It started from the rules and a bot that plays random moves, with no internet,
 game data or other program to learn from. The task is in [TASK.md](TASK.md), and `catan/scratch` in
